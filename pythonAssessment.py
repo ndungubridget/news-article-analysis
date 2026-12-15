@@ -98,6 +98,9 @@ def count_paragraphs(text):
 
 # 5. COUNT SENTENCES
 def count_sentences(text):
+    if not text.strip():
+        return 1
+
     sentences = re.findall(r'[.!?]+', text)
 
     return len(sentences)
